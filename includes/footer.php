@@ -1,0 +1,1 @@
+</main></div><footer class="footer">© <?= date('Y') ?> Sistem Informasi Bank Sampah</footer></body></html>
